@@ -1,0 +1,158 @@
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills {
+  padding: 100px 10%;
+  background: #0f172a;
+  color: #fff;
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.skills h4 {
+  color: #38bdf8;
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.skills h2 {
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.skill-card {
+  background: #1e293b;
+  border-radius: 20px;
+  padding: 30px;
+  transition: 0.4s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  border-color: #38bdf8;
+  box-shadow: 0 15px 35px rgba(56,189,248,.35);
+}
+
+/* =========================
+   ICON
+========================= */
+
+.skill-icon {
+  font-size: 50px;
+  color: #38bdf8;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.skill-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: #334155;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #06b6d4);
+  border-radius: 50px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: right;
+  line-height: 14px;
+  padding-right: 10px;
+  animation: fillBar 2s ease;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .skills {
+    padding: 80px 30px;
+  }
+
+  .skills h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills h2 {
+    font-size: 30px;
+  }
+
+  .skill-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .skills {
+    padding: 60px 20px;
+  }
+
+  .skills h4 {
+    font-size: 18px;
+  }
+
+  .skills h2 {
+    font-size: 28px;
+  }
+
+  .skill-icon {
+    font-size: 42px;
+  }
+
+  .skill-card h3 {
+    font-size: 20px;
+  }
+}

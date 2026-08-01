@@ -1,0 +1,196 @@
+/* ===========================
+   PROJECTS SECTION
+=========================== */
+
+.projects {
+  padding: 100px 10%;
+  background: #111827;
+  color: #fff;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.projects h4 {
+  text-align: center;
+  color: #38bdf8;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 50px;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 35px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.project-card {
+  background: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 35px rgba(56, 189, 248, 0.35);
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.project-content {
+  padding: 25px;
+}
+
+.project-content h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.project-content p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* ===========================
+   TAGS
+=========================== */
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.project-tags span {
+  background: #38bdf8;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.project-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.project-buttons a {
+  flex: 1;
+  text-decoration: none;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.github-btn {
+  background: #24292e;
+  color: #fff;
+}
+
+.github-btn:hover {
+  background: #000;
+}
+
+.live-btn {
+  background: #38bdf8;
+  color: #fff;
+}
+
+.live-btn:hover {
+  background: #0ea5e9;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 992px) {
+  .projects {
+    padding: 80px 30px;
+  }
+
+  .projects h2 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-buttons {
+    flex-direction: column;
+  }
+
+  .projects h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects {
+    padding: 60px 20px;
+  }
+
+  .project-card img {
+    height: 180px;
+  }
+
+  .project-content h3 {
+    font-size: 22px;
+  }
+
+  .project-tags span {
+    font-size: 12px;
+  }
+}
